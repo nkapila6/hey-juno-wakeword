@@ -1,0 +1,8 @@
+clips/
+data/
+out/
+feats*.npz
+.venv/
+__pycache__/
+.DS_Store
+explained/
